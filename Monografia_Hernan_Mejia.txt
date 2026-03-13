@@ -1,0 +1,1292 @@
+﻿INTELIGENCIA ARTIFICIAL APLICADA A LA INCLUSIÓN COMUNICATIVA DE PERSONAS CON DISCAPACIDAD AUDITIVA Y DEL HABLA EN RIOHACHA
+
+
+
+
+
+
+
+
+
+
+
+
+HERNAN DAVID MEJIA MARTINEZ
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+UNIVERSIDAD DE LA GUAJIRA
+FACULTAD DE INGENIERÍA
+PROGRAMA DE INGENIERÍA DE SISTEMAS
+2025
+
+
+INTELIGENCIA ARTIFICIAL APLICADA A LA INCLUSIÓN COMUNICATIVA DE PERSONAS CON DISCAPACIDAD AUDITIVA Y DEL HABLA EN RIOHACHA
+
+
+
+
+
+
+
+
+HERNAN DAVID MEJIA MARTINEZ
+
+
+
+
+
+
+
+
+Monografía presentada como requisito para optar al título de Ingeniero de Sistemas 
+
+
+
+
+
+
+
+
+Director: LUIS VIECCO RIVADENEIRA
+Docente y Decano de la facultad de ingeniería
+
+
+
+
+
+
+
+
+UNIVERSIDAD DE LA GUAJIRA
+FACULTAD DE INGENIERÍA
+PROGRAMA DE INGENIERÍA DE SISTEMAS
+2025
+
+
+TABLA DE CONTENIDO
+RESUMEN        5
+ABSTRACT        6
+1. EL PROBLEMA DE INVESTIGACIÓN        7
+1.1. PLANTEAMIENTO DEL PROBLEMA        7
+1.2. FORMULACIÓN DEL PROBLEMA        8
+1.3. JUSTIFICACIÓN DE LA INVESTIGACIÓN        9
+1.3.1. Justificación teórica        9
+1.3.2. Justificación Metodológica        10
+1.3.3. Justificación Práctica        11
+1.3.4. Justificación Social        12
+1.4. OBJETIVOS DE LA INVESTIGACIÓN        13
+1.4.1. Objetivo General        13
+1.4.2. Objetivos específicos        13
+1.5. DELIMITACIÓN DE LA INVESTIGACIÓN        13
+1.5.1. Delimitación Espacial        13
+1.5.2. Delimitación Temporal        14
+1.5.3. Delimitación Poblacional        14
+1.5.4. Delimitación Temática        14
+2. MARCO TEÓRICO        15
+2.1. ANTECEDENTES DE LA INVESTIGACIÓN        15
+2.2. FUNDAMENTACIÓN TEÓRICA        16
+2.2.1. Inteligencia Artificial (IA)        16
+2.2.2. Lengua de Señas        17
+2.2.3. Inclusión Comunicativa        17
+2.2.4. Accesibilidad Digital        18
+2.2.5. Tecnologías Asistivas        18
+2.2.6. Diseño Centrado en el Usuario (DCU)        19
+2.3. MARCO CONCEPTUAL        19
+2.3.1. Inteligencia Artificial (IA)        19
+2.3.2. Visión por Computador        19
+2.3.3. Lengua de Señas Colombiana (LSC)        19
+2.3.4. Inclusión Comunicativa        19
+2.3.5. Accesibilidad Digital        20
+2.3.6. Tecnologías Asistivas        20
+2.3.7. Diseño Centrado en el Usuario (DCU)        20
+2.4. MARCO LEGAL        20
+2.4.1. Normativa Local (La Guajira y Riohacha)        21
+2.4.2. Relevancia para el Proyecto        21
+2.5. SISTEMA DE VARIABLES        22
+2.5.1. Definición Nominal        22
+2.5.2. Definición Conceptual        22
+2.5.3. Definición Operacional        23
+2.5.4. Operacionalización de variables        24
+3. MARCO METODOLÓGICO        25
+3.1. TIPO DE INVESTIGACIÓN        25
+3.2. ENFOQUE DE LA INVESTIGACIÓN        25
+3.3. DISEÑO DE LA INVESTIGACIÓN        26
+3.4. Población y muestra        27
+3.4.1. Población        27
+3.4.2. Muestra        28
+3.5. TECNICAS DE RECOLECCION DE DATOS        30
+3.5.1. Observación        30
+3.5.2. Entrevista        30
+3.5.3. Encuesta        30
+3.6. INSTRUMENTOS DE RECOLECCIÓN DE DATOS        31
+3.6.1. Cuestionario estructurado (Escala de Likert)        31
+3.6.2. Guía de entrevista semiestructurada        32
+3.7. PROCEDIMIENTO        32
+4. RESULTADOS        35
+4.1. Resultados Cuantitativos (Análisis de Encuesta Tipo Likert)        35
+4.1.1. Promedio        35
+4.1.2. Rango (Mínimo - Máximo)        35
+4.1.3. Desviación Estándar        35
+4.1.4. Preguntas        36
+4.2. Resultados Cualitativos (Entrevista Semiestructurada)        45
+4.3. Resultados del Modelo Exploratorio de IA        46
+4.3.1. Funcionamiento Básico        46
+4.3.2. Captura de datos        48
+4.3.3. Entrenamiento        52
+4.3.4. Traducción        54
+5. CONCLUSIONES        56
+6. RECOMENDACIONES        58
+6.1. Ampliación del prototipo        58
+6.2. Potencial de uso en otros lenguajes de señas        59
+6.3. Exploración de la traducción inversa (texto/voz → señas)        59
+6.4. Profundización en entrenamiento y datasets locales        60
+6.5. Desarrollo de versiones móviles        60
+7. REFERENCIAS BIBLIOGRÁFICAS        61
+
+
+
+
+
+
+
+
+
+
+RESUMEN
+La presente investigación analiza el potencial de la inteligencia artificial (IA) como alternativa para fortalecer la inclusión comunicativa de las personas con discapacidad auditiva y del habla en el Distrito de Riohacha, una población que históricamente ha enfrentado barreras significativas para ejercer su derecho a la comunicación. A partir de un enfoque metodológico mixto, que integra métodos cualitativos y cuantitativos, se estudiaron las problemáticas sociales, tecnológicas y educativas que afectan esta comunidad, así como sus percepciones y necesidades frente al uso de herramientas tecnológicas inclusivas.
+Mediante encuestas aplicadas a personas con discapacidad auditiva y del habla, entrevistas semiestructuradas y observaciones directas, se identificaron dificultades recurrentes relacionadas con la ausencia de intérpretes, la limitada disponibilidad de recursos tecnológicos adaptados y la escasa formación en Lengua de Señas Colombiana en los servicios públicos y educativos. Al mismo tiempo, los participantes manifestaron un alto interés y disposición hacia el uso de tecnologías basadas en IA, especialmente aquellas capaces de interpretar señas y traducirlas a texto o voz.
+Los resultados evidencian que la IA constituye una alternativa pertinente y viable para mejorar la interacción comunicativa, favorecer la autonomía y promover la participación social de esta población. Asimismo, se propone un modelo conceptual de aplicación basado en visión por computador y aprendizaje automático, orientado a la interpretación de señas en tiempo real. Este estudio contribuye a la comprensión del papel de la tecnología inclusiva en contextos con brechas tecnológicas, como Riohacha, y refuerza la necesidad de impulsar iniciativas que garanticen el acceso equitativo a la comunicación.
+
+
+Palabras clave: Inteligencia artificial, inclusión comunicativa, discapacidad auditiva, lengua de señas, accesibilidad digital, Riohacha.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ABSTRACT
+This research analyzes the potential of artificial intelligence (AI) as an alternative to strengthen communicative inclusion for people with hearing and speech disabilities in the District of Riohacha. This population continues to face significant social, technological, and educational barriers that restrict their right to communication and full participation in daily life. Using a mixed-method approach, the study combines quantitative data obtained through structured surveys with qualitative information gathered from semi-structured interviews and direct observations.
+The findings reveal persistent challenges such as the limited availability of sign language interpreters, insufficient technological resources adapted to the needs of the deaf community, and the lack of institutional strategies that promote accessible communication. However, participants expressed high interest in the use of AI-based tools, especially those capable of interpreting sign language and translating gestures into voice or text in real time.
+Based on these results, a conceptual model of an AI application is proposed, incorporating computer vision and machine learning techniques to support sign language recognition. The study demonstrates that artificial intelligence represents a viable and relevant solution for improving communicative interaction, autonomy, and social inclusion among people with hearing and speech disabilities. Furthermore, it highlights the importance of developing inclusive technologies tailored to regional contexts such as Riohacha, where technological and social inequalities persist.
+Keywords: Artificial intelligence, communicative inclusion, hearing disability, sign language, digital accessibility, Riohacha.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. EL PROBLEMA DE INVESTIGACIÓN
+
+
+1.1. PLANTEAMIENTO DEL PROBLEMA
+Las personas con discapacidad auditiva y del habla enfrentan múltiples barreras para su comunicación e inclusión social en todo el mundo. Según la Organización Mundial de la Salud (OMS), más del 5 % de la población mundial —equivalente a más de 446 millones de personas— padece algún tipo de pérdida auditiva, y se prevé que para el año 2050 esta cifra aumente a una de cada diez personas. En muchos casos, esta condición viene acompañada de dificultades en el habla, lo que agrava los desafíos para interactuar con su entorno.
+Ante esta realidad, las tecnologías basadas en inteligencia artificial (IA) han emergido como una posible solución para mejorar la calidad de vida de personas con discapacidades sensoriales. Herramientas como Slite, un videojuego educativo que enseña lengua de señas corrigiendo gestos en tiempo real mediante IA, y dispositivos como las gafas Meta Ray-Ban con asistencia visual por IA, demuestran el potencial transformador de esta tecnología. Estas iniciativas permiten superar algunas de las barreras de comunicación, favoreciendo la autonomía y la inclusión. Sin embargo, su disponibilidad y uso efectivo siguen siendo limitados, especialmente en países en desarrollo donde las brechas tecnológicas son más amplias.
+En Colombia, cerca de 500.000 personas viven con discapacidad auditiva, muchas de ellas también presentan dificultades en el habla. A pesar de que existen políticas públicas que promueven la inclusión, los avances son insuficientes: apenas el 5 % de los jóvenes sordos accede a la educación superior, y el acceso a tecnologías de apoyo sigue siendo reducido. Las aulas digitales y otros programas de inclusión tecnológica, aunque bien intencionados, en muchos casos no se mantienen ni actualizan, limitando su efectividad.
+
+
+
+
+La situación en el Distrito de Riohacha, Departamento de La Guajira, refleja esta problemática en forma agravada. La ausencia de tecnologías accesibles, la escasez de intérpretes de lengua de señas y la falta de políticas sostenidas dificultan que las personas con discapacidad auditiva y del habla puedan ejercer su derecho a la comunicación. Aunque en 2011 se habilitó un aula digital para esta población, no se tienen registros de su continuidad ni de nuevas acciones orientadas a la accesibilidad en los últimos años.
+Entre las causas de esta situación destacan la falta de inversión en infraestructura accesible, la carencia de proyectos tecnológicos adaptados y la limitada formación en lengua de señas en sectores clave como la salud, la educación y los servicios públicos.  
+
+
+1.2. FORMULACIÓN DEL PROBLEMA
+Todo esto deriva en exclusión social, dificultades en la interacción diaria, y acceso restringido a oportunidades fundamentales para una vida digna y autónoma.
+En este contexto, la aplicación de la inteligencia artificial se presenta como una alternativa viable para favorecer la inclusión comunicativa mediante herramientas que traduzcan o interpreten la lengua de señas y generen puentes entre la población con discapacidad y la sociedad oyente. Ante este panorama, surge la siguiente pregunta de investigación: ¿Cómo puede la inteligencia artificial contribuir a la inclusión comunicativa de las personas con discapacidad auditiva y del habla en el Distrito de Riohacha, superando las barreras tecnológicas, sociales y educativas que limitan su interacción y participación social?
+
+
+
+
+
+
+
+
+1.3. JUSTIFICACIÓN DE LA INVESTIGACIÓN
+
+
+1.3.1. Justificación teórica
+El desarrollo de tecnologías inclusivas representa un campo emergente y estratégico dentro de la inteligencia artificial y la accesibilidad digital. En particular, las soluciones diseñadas para facilitar la comunicación de personas con discapacidad auditiva y del habla han demostrado un potencial significativo, aunque aún enfrentan barreras de implementación, especialmente en contextos con baja disponibilidad tecnológica y limitada infraestructura educativa.
+Según Asuncion, Hernández y Paredes (2021), “la inteligencia artificial aplicada a la asistencia de personas con discapacidad representa una oportunidad para eliminar barreras comunicativas y mejorar la calidad de vida, especialmente cuando se integra en herramientas accesibles y adaptadas al entorno social del usuario”. Esta afirmación refuerza la necesidad de promover alternativas tecnológicas diseñadas desde y para los contextos reales en los que habita esta población.
+En este marco, el presente proyecto se orienta a analizar y evaluar el potencial de la inteligencia artificial aplicada a la inclusión comunicativa de las personas con discapacidad auditiva y del habla en Riohacha. La intención es cerrar la brecha existente entre los avances tecnológicos y la inclusión efectiva de las personas con discapacidad sensorial y comunicativa, generando evidencia práctica sobre el impacto positivo de la IA en entornos sociales vulnerables.
+ Al aportar un enfoque que combina visión por computador, aprendizaje automático y diseño centrado en el usuario, este estudio contribuye no solo al desarrollo de propuestas técnicas, sino también al conocimiento académico en el campo de la accesibilidad digital y la justicia comunicativa, especialmente en regiones como Riohacha, donde las condiciones de exclusión son más marcadas.
+
+
+
+
+
+
+
+
+1.3.2. Justificación Metodológica
+Este proyecto se fundamenta en un enfoque metodológico mixto, combinando elementos cuantitativos y cualitativos para abordar integralmente la problemática comunicativa de las personas con discapacidad auditiva y del habla.
+Desde el enfoque cuantitativo, se recopilarán datos objetivos mediante encuestas y pruebas experimentales con prototipos de modelos de inteligencia artificial, lo cual permitirá medir su precisión, la frecuencia de errores y la mejora en los procesos comunicativos. Desde el enfoque cualitativo, se realizarán entrevistas y observaciones que facilitarán la comprensión profunda de las experiencias, percepciones y necesidades de los usuarios y sus entornos cercanos.
+Según Hernández, Fernández y Baptista (2014), “el enfoque mixto permite aprovechar las fortalezas de los enfoques cualitativo y cuantitativo para ofrecer una visión más completa del fenómeno de estudio”. En este sentido, la combinación de métodos aportará tanto validez externa como comprensión contextual del impacto de la inteligencia artificial en la inclusión comunicativa.
+Además, se incorporarán pruebas de usabilidad siguiendo los principios del diseño centrado en el usuario (Norman, 2013), lo que permitirá garantizar que las soluciones exploradas sean funcionales, intuitivas y accesibles para sus destinatarios. Este enfoque metodológico asegura no solo confiabilidad en los resultados, sino también la viabilidad del proyecto dentro de los recursos y condiciones del contexto local de Riohacha.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1.3.3. Justificación Práctica
+La aplicación de la inteligencia artificial para favorecer la inclusión comunicativa de las personas con discapacidad auditiva y del habla tiene un impacto directo en su vida cotidiana, al ofrecer alternativas concretas que reducen las barreras que actualmente impiden su plena participación en la sociedad.
+El uso de IA en este ámbito puede convertirse en un recurso clave en áreas como la salud, la educación y el empleo, donde la ausencia de comunicación efectiva suele generar exclusión. De acuerdo con Ladner (2015), “la tecnología accesible debe entenderse como una extensión de los derechos humanos, al permitir la participación plena de las personas con discapacidad en todos los aspectos de la vida”.
+En este sentido, el proyecto busca no solo explorar soluciones tecnológicas viables, sino también promover el ejercicio del derecho a la comunicación y la autonomía personal. Asimismo, estas herramientas pueden servir como apoyo en la formación académica y profesional de las personas sordas, y como facilitadores en la prestación de servicios públicos, al actuar como puentes comunicativos entre la comunidad con discapacidad y la sociedad oyente.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1.3.4. Justificación Social
+La comunicación es un derecho fundamental reconocido por organismos internacionales como la ONU y la UNESCO. Sin embargo, las personas con discapacidad auditiva y del habla siguen enfrentando exclusión en múltiples dimensiones de la vida social. Este proyecto responde a esa deuda histórica mediante la exploración de alternativas tecnológicas accesibles e inclusivas, que contribuyan a construir una sociedad más justa y equitativa.
+El impacto social se extiende más allá de los usuarios directos: familiares, docentes, profesionales de la salud y servidores públicos también se benefician al contar con medios que faciliten la interacción y la comprensión mutua. Según la UNESCO (2022), el acceso equitativo a la información y a las tecnologías es esencial para lograr sociedades inclusivas en las que todas las personas puedan participar activamente.
+Además, el proyecto tiene el potencial de generar un cambio cultural en la manera como se percibe la discapacidad, promoviendo la visibilidad de las personas sordas y con dificultades en el habla como sujetos activos, capaces y con derecho a la participación plena. Particularmente en Riohacha, donde las brechas tecnológicas y sociales son más marcadas, esta iniciativa puede convertirse en un referente de inclusión y transformación comunitaria.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1.4. OBJETIVOS DE LA INVESTIGACIÓN
+
+
+1.4.1. Objetivo General
+Analizar el potencial de la inteligencia artificial como alternativa para favorecer la inclusión comunicativa de las personas con discapacidad auditiva y del habla en el Distrito de Riohacha.
+
+
+1.4.2. Objetivos específicos
+
+
+* Identificar las principales barreras comunicativas, sociales y tecnológicas que enfrentan las personas con discapacidad auditiva y del habla en el Distrito de Riohacha.
+
+
+* Revisar y evaluar enfoques de inteligencia artificial aplicados al reconocimiento de señas y a la accesibilidad comunicativa en contextos similares.
+
+
+* Proponer un modelo conceptual o prototipo exploratorio de aplicación de IA que contribuya a mejorar la interacción entre la comunidad sorda y la sociedad oyente.
+
+
+* Validar la pertinencia y viabilidad de la aplicación de la IA en este contexto mediante entrevistas y pruebas de usabilidad con usuarios y actores sociales involucrados.
+
+
+1.5. DELIMITACIÓN DE LA INVESTIGACIÓN
+
+
+1.5.1. Delimitación Espacial
+El proyecto se ejecutará en el Distrito de Riohacha, Departamento de La Guajira, Colombia. Esta zona presenta limitaciones significativas en el acceso a tecnologías adaptadas, especialmente para personas con discapacidad auditiva y del habla. La ausencia de herramientas inclusivas y la escasa presencia de intérpretes de lengua de señas reflejan la necesidad urgente de soluciones innovadoras que promuevan la equidad comunicativa en la región.
+1.5.2. Delimitación Temporal
+El proyecto se desarrollará en un período de seis meses o menor. Durante este tiempo se llevarán a cabo las siguientes fases: investigación documental, levantamiento de información en el contexto local, diseño de un modelo conceptual o prototipo exploratorio basado en inteligencia artificial, validación preliminar con usuarios y actores sociales, y análisis del impacto potencial en la inclusión comunicativa de la población objeto de estudio.
+1.5.3. Delimitación Poblacional
+La población objeto del estudio está conformada por personas con discapacidad auditiva y del habla que residen en el Distrito de Riohacha, con especial atención a quienes enfrentan barreras de comunicación en su vida cotidiana. Adicionalmente, se considerará la participación indirecta de familiares, docentes, personal de salud y funcionarios públicos, quienes también podrán beneficiarse de las propuestas y modelos de aplicación de la inteligencia artificial como herramientas de apoyo en la interacción con esta comunidad.
+
+
+1.5.4. Delimitación Temática
+La investigación se enfoca en el estudio y aplicación de la inteligencia artificial como herramienta para favorecer la inclusión comunicativa de personas con discapacidad auditiva y del habla en el Distrito de Riohacha. Temáticamente, se aborda el uso de técnicas de visión por computador y modelos de aprendizaje automático orientados al reconocimiento básico de señas y a la interpretación de gestos que faciliten la interacción entre la comunidad sorda y la población oyente.
+El estudio se limita al diseño y validación preliminar de un modelo conceptual o prototipo exploratorio, considerando aspectos de accesibilidad digital, diseño centrado en el usuario y tecnologías asistivas. No se abordan procesos de implementación masiva, desarrollos avanzados de la Lengua de Señas Colombiana ni componentes clínicos o lingüísticos especializados, enfocándose exclusivamente en evaluar la pertinencia y viabilidad inicial de la IA en este contexto local.
+
+
+
+
+
+
+
+
+2. MARCO TEÓRICO
+
+
+2.1. ANTECEDENTES DE LA INVESTIGACIÓN
+La inteligencia artificial (IA) se ha posicionado como una herramienta clave para mejorar la calidad de vida de personas con discapacidades sensoriales y comunicativas. Proyectos como Slite, un videojuego desarrollado por estudiantes universitarios para enseñar lengua de señas, utilizan algoritmos de IA que capturan y corrigen gestos en tiempo real, mostrando un gran potencial educativo (El País, 2025).
+
+De igual forma, dispositivos como las gafas Meta Ray-Ban, que integran IA para reconocer objetos y leer textos del entorno, han demostrado su utilidad en la asistencia de personas invidentes, facilitando la interacción en la vida cotidiana (El País, 2024).
+Estos avances reflejan el papel transformador de la IA en el ámbito de la inclusión; sin embargo, su adopción no es homogénea. En regiones con menor desarrollo tecnológico, las brechas de acceso limitan su implementación, debido a factores como la falta de infraestructura, la escasa formación técnica y el insuficiente apoyo estatal (UNESCO, 2021).
+En Colombia, se estima que aproximadamente 500.000 personas presentan pérdida auditiva (Portafolio, 2024). A pesar de la existencia de políticas públicas, la inclusión educativa y tecnológica de esta población sigue siendo insuficiente: solo el 5 % de los jóvenes sordos accede a la educación superior (Diario Oriente, 2023). Programas como las aulas digitales adaptadas han tenido resultados limitados, principalmente por restricciones presupuestales, carencia de intérpretes de lengua de señas y falta de formación docente especializada (MinTIC, 2023).
+
+
+
+
+
+
+En el caso de Riohacha, La Guajira, las dificultades son aún más notorias. Aunque en 2011 se habilitó un aula para sordociegos, no se han evidenciado avances significativos en el uso de tecnologías inclusivas (El Informador, 2011). Factores como la falta de inversión, la desactualización tecnológica y la debilidad de las políticas locales impiden garantizar el derecho a la comunicación de las personas con discapacidad auditiva y del habla (La Guajira Hoy, 2023).
+Frente a este panorama, resulta pertinente explorar cómo la IA puede contribuir a la inclusión comunicativa en contextos como Riohacha, ofreciendo soluciones adaptadas a las necesidades sociales y tecnológicas de la región.
+
+
+2.2. FUNDAMENTACIÓN TEÓRICA
+2.2.1. Inteligencia Artificial (IA)
+En los últimos años, la Inteligencia Artificial (IA) ha pasado de ser un campo teórico a convertirse en un recurso aplicado a múltiples escenarios sociales. La UNESCO (2021) la define como el conjunto de sistemas capaces de realizar tareas asociadas a procesos cognitivos humanos, tales como el aprendizaje, la percepción o la interpretación de patrones. Esta definición no solo resalta su capacidad técnica, sino también su creciente papel como herramienta que puede apoyar la accesibilidad y la inclusión.
+Dentro de este proyecto, la IA se comprende especialmente desde la visión por computador y el aprendizaje automático, dos áreas que permiten analizar imágenes y movimientos para identificar patrones propios de la comunicación visual. Esto resulta fundamental cuando se trata de interpretar la Lengua de Señas, cuyo carácter gestual, espacial y expresivo exige modelos capaces de reconocer movimientos complejos y variaciones naturales entre usuarios. Así, la IA se convierte en una alternativa tecnológica que puede ampliar las posibilidades comunicativas de las personas sordas en contextos donde el acceso a intérpretes es limitado.
+
+
+2.2.2. Lengua de Señas 
+Las lenguas de señas, lejos de ser simples gestos aislados, constituyen sistemas lingüísticos completos con reglas gramaticales y estructuras propias. La ONU (2023) enfatiza que más de 70 millones de personas sordas en el mundo se comunican a través de ellas, y que cada país posee su propia variante, resultado de procesos culturales e históricos particulares. En Colombia, la Lengua de Señas Colombiana (LSC) ha sido reconocida legalmente y forma parte de la identidad cultural de la comunidad sorda.
+Este reconocimiento implica considerar la complejidad de sus componentes: la configuración de la mano, el punto de articulación, la orientación, el movimiento y las expresiones faciales. Para que una herramienta basada en IA pueda aproximarse a esta riqueza lingüística, debe respetar estos parámetros y desarrollarse con la participación activa de usuarios sordos, evitando interpretaciones simplificadas o descontextualizadas.
+
+
+2.2.3. Inclusión Comunicativa
+Hablar de inclusión comunicativa implica pensar en la posibilidad real que tienen las personas con discapacidad auditiva o del habla de participar en igualdad de condiciones en la vida social. Esto supone eliminar las barreras que dificultan el acceso a información, servicios y relaciones interpersonales. Bajo esta perspectiva, la tecnología (particularmente la IA) puede asumir un papel complementario para favorecer la interacción entre la comunidad sorda y la población oyente.
+El objetivo no es sustituir al intérprete humano, sino ampliar las oportunidades de comunicación en espacios donde su presencia es escasa o inexistente. En lugares como Riohacha, donde los recursos especializados son limitados, una herramienta tecnológica puede convertirse en un acompañante comunicativo que reduzca la dependencia y fortalezca la autonomía de los usuarios.
+
+
+2.2.4. Accesibilidad Digital
+La accesibilidad digital es un principio que promueve el diseño de tecnologías utilizables por todas las personas, sin importar sus capacidades. La UNESCO (2022) señala que garantizar el acceso equitativo a la información es un componente esencial de las sociedades inclusivas. Este principio se encuentra respaldado por estándares internacionales como las WCAG, las cuales orientan la estructura visual, la navegación, el contraste y las alternativas textuales de los entornos digitales.
+En el caso de este proyecto, asegurar la accesibilidad implica considerar que tanto las personas sordas como sus interlocutores oyentes deben poder utilizar la herramienta sin barreras adicionales. La inclusión tecnológica sólo es efectiva cuando la interfaz es clara, usable y adaptada a las necesidades de quienes dependen de ella para comunicarse.
+
+
+2.2.5. Tecnologías Asistivas
+Las tecnologías asistivas comprenden un conjunto de dispositivos y sistemas diseñados para compensar limitaciones funcionales y facilitar la autonomía personal. Entre ellas se encuentran herramientas de apoyo comunicativo, aplicaciones de reconocimiento de gestos y softwares que traducen contenidos visuales a otros formatos más accesibles.
+En este proyecto, la IA aplicada a la interpretación de señas se concibe como una herramienta asistiva que puede servir como puente comunicativo. Su valor radica en su capacidad para extenderse a diversos contextos: aulas, centros médicos, instituciones públicas y espacios familiares, donde la falta de intérpretes suele representar un obstáculo significativo.
+
+
+
+
+2.2.6. Diseño Centrado en el Usuario (DCU)
+El Diseño Centrado en el Usuario (DCU) es un enfoque que busca que los productos tecnológicos respondan fielmente a las necesidades reales de sus usuarios. Norman (2013) enfatiza que ningún diseño es efectivo si desconoce el contexto, las capacidades y las limitaciones de quienes lo utilizarán.
+En este estudio, aplicar el DCU significa involucrar directamente a personas con discapacidad auditiva y del habla desde las primeras etapas del diseño, escuchar sus experiencias y validar sus interacciones con el prototipo. Este proceso permite ajustar la herramienta y garantizar que no solo funcione técnicamente, sino que también sea significativa y accesible para su comunidad usuaria.
+2.3. MARCO CONCEPTUAL
+El desarrollo de esta investigación se sustenta en una serie de conceptos que se articulan entre sí para comprender el papel de la IA en la inclusión comunicativa. Los principales son los siguientes:
+2.3.1. Inteligencia Artificial (IA)
+Tecnología que permite que un sistema aprenda e intérprete patrones, especialmente útil para analizar imágenes y movimientos propios de la comunicación gestual.
+2.3.2. Visión por Computador
+Área de la IA que se encarga de interpretar información visual. En este proyecto, posibilita identificar movimientos de manos, expresiones faciales y configuraciones espaciales de la LSC.
+2.3.3. Lengua de Señas Colombiana (LSC)
+Sistema lingüístico natural utilizado por la comunidad sorda en Colombia, compuesto por parámetros manuales y no manuales que deben ser respetados para asegurar una interpretación fiable.
+2.3.4. Inclusión Comunicativa
+Proceso que garantiza que todas las personas participen plenamente en la interacción social. En este estudio, se relaciona con el uso de IA como apoyo a la comunicación entre personas sordas y oyentes.
+2.3.5. Accesibilidad Digital
+Principio que orienta la creación de herramientas que todas las personas puedan usar, incluyendo estándares como WCAG (Pautas de Accesibilidad al Contenido Web), fundamentales para el diseño del prototipo.
+2.3.6. Tecnologías Asistivas
+Herramientas diseñadas para apoyar funciones específicas, como aplicaciones que interpretan señas o transforman información visual en formatos accesibles.
+2.3.7. Diseño Centrado en el Usuario (DCU)
+Enfoque que prioriza la participación activa de los usuarios finales para asegurar que la tecnología desarrollada responda a sus necesidades reales.
+
+
+2.4. MARCO LEGAL
+El proyecto se sustenta en normativas internacionales y nacionales que promueven la accesibilidad, la inclusión y los derechos de las personas con discapacidad:
+● Convención sobre los Derechos de las Personas con Discapacidad (ONU, 2006) – Ley 1346 de 2009 en Colombia. Reconoce la accesibilidad a la información y la comunicación como un derecho fundamental.
+● Ley 982 de 2005. Establece normas para la equiparación de oportunidades para personas sordas y sordociegas, incluyendo el reconocimiento oficial de la Lengua de Señas Colombiana (LSC).
+● Ley 1618 de 2013. Garantiza el ejercicio pleno de los derechos de las personas con discapacidad, destacando el uso de tecnologías inclusivas.
+● Ley 1098 de 2006 (Código de Infancia y Adolescencia). Protege el derecho de los niños y adolescentes con discapacidad a recibir educación con tecnologías adaptadas.
+● Política Nacional de Discapacidad e Inclusión Social – CONPES 166 de 2013. Fomenta el acceso a la información, la comunicación y la educación inclusiva mediante tecnologías accesibles.
+2.4.1. Normativa Local (La Guajira y Riohacha)
+En el contexto del Distrito de Riohacha, las instituciones educativas y entidades territoriales deben armonizar sus prácticas con las políticas nacionales e internacionales orientadas a la inclusión. La región enfrenta desafíos significativos en materia de accesibilidad tecnológica y disponibilidad de intérpretes de Lengua de Señas, lo que afecta directamente la comunicación y el acceso a servicios de la población sorda.
+La Universidad de La Guajira, como principal institución de educación superior del departamento, tiene la responsabilidad y la oportunidad de implementar estrategias que atiendan estas brechas. Esto incluye favorecer el desarrollo de proyectos con impacto social, promover herramientas tecnológicas accesibles y garantizar ambientes educativos inclusivos, especialmente en escenarios donde la comunidad sorda enfrenta mayores barreras de comunicación, como lo son los estudiantes guías y mentores encargados de hacer que la integración de los nuevos estudiantes sea facilitada.
+2.4.2. Relevancia para el Proyecto
+* Promover la igualdad de oportunidades en educación
+Respaldado por la Convención de la ONU, la Ley 1618 de 2013 y los principios del ODS 4, que garantizan el derecho a una educación inclusiva y equitativa, con apoyos adecuados para personas con discapacidad.
+* Fomentar el uso de tecnologías para la inclusión comunicativa
+En concordancia con la Ley 982 de 2005, el CONPES 166 de 2013 y la Ley 30 de 1992, que incentivan la adopción de herramientas tecnológicas como mecanismo para eliminar barreras educativas y sociales.
+* Responder a necesidades regionales de La Guajira
+Considerando las limitaciones locales en materia de acceso a intérpretes, infraestructura tecnológica y servicios de apoyo, el proyecto contribuye a fortalecer el sistema educativo regional mediante soluciones innovadoras y adaptables.
+2.5. SISTEMA DE VARIABLES
+
+
+En esta sección se presentan las variables centrales del estudio, descritas desde sus definiciones nominal, conceptual y operacional, lo cual permite estructurar de manera clara el análisis de la relación entre la aplicación de la inteligencia artificial y la inclusión comunicativa de las personas con discapacidad auditiva y del habla en el Distrito de Riohacha.
+
+
+2.5.1. Definición Nominal
+La definición nominal establece el significado general de cada variable dentro del contexto de la investigación.
+* Aplicación de la inteligencia artificial: Uso de sistemas computacionales capaces de reconocer patrones, procesar información visual y ejecutar tareas asociadas al análisis y comprensión de la Lengua de Señas mediante técnicas tecnológicas avanzadas.
+
+* Inclusión comunicativa: Condición en la cual las personas con discapacidad auditiva y del habla participan en igualdad de condiciones en interacciones sociales, educativas y comunitarias, utilizando medios que eliminan barreras comunicativas.
+2.5.2. Definición Conceptual
+La definición conceptual precisa el significado técnico de cada variable a partir del marco teórico desarrollado.
+   * Aplicación de la inteligencia artificial: Según la UNESCO (2021), la inteligencia artificial comprende sistemas capaces de realizar procesos cognitivos complejos como el reconocimiento de patrones y el aprendizaje. En esta investigación, la IA se entiende como el conjunto de métodos basados en visión por computador y aprendizaje automático orientados al reconocimiento de señas y gestos para apoyar la comunicación de personas sordas.
+
+   * Inclusión comunicativa: Es el proceso mediante el cual se eliminan las limitaciones que impiden a las personas con discapacidad auditiva y del habla acceder a la interacción social, la información y los servicios. Se fundamenta en los principios de accesibilidad y participación plena establecidos por la Convención sobre los Derechos de las Personas con Discapacidad (ONU, 2006), favoreciendo la autonomía y la comprensión mutua entre usuarios sordos y oyentes.
+
+2.5.3. Definición Operacional
+La definición operacional establece cómo se observará y medirá cada variable dentro del estudio.
+      * Aplicación de la inteligencia artificial:
+ Se evaluará mediante los resultados del prototipo desarrollado, considerando:
+
+         * nivel de precisión del reconocimiento de señas o gestos,
+
+         * funcionamiento técnico (latencia, estabilidad, detección en tiempo real),
+
+         * facilidad de uso percibida,
+
+         * cumplimiento de criterios de accesibilidad digital,
+
+         * Validación preliminar por parte de usuarios sordos y oyentes.
+
+La medición se realizará mediante pruebas piloto, observación directa y cuestionarios de valoración.
+
+            * Inclusión comunicativa:
+ Se medirá considerando los siguientes indicadores:
+
+               * percepción de mejora en la interacción entre usuarios sordos y oyentes,
+
+               * facilidad en la comprensión de mensajes a través del prototipo,
+
+               * reducción de barreras comunicativas en contextos cotidianos,
+
+               * grado de autonomía comunicativa reportado por los participantes.
+
+
+Los datos se obtendrán mediante encuestas, entrevistas semiestructuradas y análisis del uso del prototipo en la prueba piloto.
+
+
+
+
+
+
+
+
+2.5.4. Operacionalización de variables
+
+
+Objetivo
+	Variables
+	Definición
+	Dimensiones
+	Indicadores
+	Analizar el potencial de la inteligencia artificial como alternativa para favorecer la inclusión comunicativa de las personas con discapacidad auditiva y del habla en el Distrito de Riohacha.
+	Aplicación de la inteligencia artificial (VI)
+	Uso de algoritmos y modelos de IA para apoyar procesos de comunicación inclusiva
+	Funcionalidad de la IA
+	● Reconocimiento de patrones de señas.
+● Capacidad de adaptación a contextos locales.
+● Nivel de precisión percibido por los usuarios.
+	Pertinencia tecnológica
+	● Disponibilidad de recursos tecnológicos.
+● Accesibilidad de la solución para la comunidad.
+	Inclusión comunicativa (VD)
+	Grado en que la IA mejora la interacción y comunicación de personas con discapacidad auditiva y del habla.
+	Interacción comunicativa
+ 
+	● Frecuencia de comunicación con personas oyentes.
+● Nivel de comprensión mutua reportado.
+	Inclusión social
+	● Participación en actividades educativas, laborales o sociales.
+● Uso de la IA como apoyo en situaciones cotidianas.
+	
+
+3. MARCO METODOLÓGICO
+
+
+3.1. TIPO DE INVESTIGACIÓN
+La presente investigación es de tipo no experimental, debido a que no se manipularon deliberadamente variables en un entorno controlado. En lugar de ello, se observarán y analizarán las condiciones comunicativas reales de las personas con discapacidad auditiva y del habla en el Distrito de Riohacha, así como sus interacciones con un modelo prototipo exploratorio basado en inteligencia artificial.
+Este tipo de estudio permite comprender cómo se comportan los participantes frente a la propuesta, sin intervenir directamente en sus dinámicas sociales o comunicativas.
+
+
+3.2. ENFOQUE DE LA INVESTIGACIÓN
+La investigación adopta un enfoque metodológico mixto, integrando elementos cuantitativos y cualitativos para abordar de manera amplia y profunda la problemática.
+                  * Desde el enfoque cuantitativo, se recopilarán datos sobre la presencia de barreras comunicativas y el nivel de aceptación, comprensión y utilidad percibida de la aplicación potencial de la IA en este contexto. También se evaluarán métricas preliminares del prototipo exploratorio, como precisión percibida, adaptabilidad y facilidad de uso.
+
+                  * Desde el enfoque cualitativo, se indagarán las experiencias, necesidades, percepciones y expectativas de los usuarios mediante entrevistas, grupos focales y pruebas de usabilidad, con el fin de comprender cómo las tecnologías basadas en IA podrían contribuir a su inclusión comunicativa.
+
+Como señalan Hernández, Fernández y Baptista (2014), el enfoque mixto ofrece una visión más completa al combinar datos numéricos y perspectivas subjetivas, siendo adecuado en estudios que examinan el impacto humano de tecnologías emergentes.
+
+
+
+
+3.3. DISEÑO DE LA INVESTIGACIÓN
+El diseño es transversal descriptivo, ya que la recolección de datos se realizará en un único periodo o etapa del estudio.
+Este diseño permite describir las condiciones actuales de comunicación de la población objetivo, identificar las principales barreras que enfrentan y analizar la aceptación y viabilidad de un modelo conceptual o prototipo exploratorio de IA como herramienta de apoyo comunicativo.
+El enfoque transversal descriptivo resulta pertinente porque:
+                     * caracteriza una realidad puntual del contexto local,
+
+                     * ofrece datos para comprender la situación comunicativa actual,
+
+                     * permite evaluar de manera inicial el potencial de la IA para mejorar la inclusión comunicativa,
+
+                     * no pretende establecer causalidad, sino describir y explorar relaciones entre las variables estudiadas.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+3.4. Población y muestra
+Según el “Plan de Desarrollo Riohacha 2024-2027” y un Censo del 2018 realizado por el DANE en el distrito de Riohacha, de un total de 5.775 personas encuestadas:
+Existen 187 casos de personas que tienen dificultad al momento de hablar y escuchar.
+ 
+	 
+	No puede hacerlo
+	Dificultad para: Oír la voz o los sonidos y hablar o conversar
+	 
+Casos
+ 
+	 
+187
+ 
+	Tabla de casos con discapacidad (Plan de desarrollo de Riohacha 2024-2027)
+ 
+Estos datos evidencian que existe una parte significativa de la población con discapacidades auditivas y del habla, lo que resalta la importancia de diseñar herramientas tecnológicas que promuevan su inclusión.
+
+
+3.4.1. Población
+La población objeto de estudio está compuesta por personas con discapacidad auditiva y del habla que residen en el Distrito de Riohacha, La Guajira.
+
+
+
+
+
+
+3.4.2. Muestra
+La población total identificada para este estudio corresponde a 187 personas con discapacidad auditiva y del habla en el Distrito de Riohacha. No obstante, su acceso presenta dificultades importantes debido a la dispersión geográfica, la limitada participación en redes comunitarias formales y la ausencia de registros institucionales actualizados. Incluso con el apoyo de organizaciones locales como la Asociación de Sordos de Riohacha, no fue posible contactar de manera directa a todos los potenciales participantes, dado que muchos de ellos no se encuentran vinculados a organizaciones o presentan restricciones de movilidad y comunicación.
+Considerando estas condiciones y la naturaleza vulnerable y difícilmente accesible de la población objetivo, se recurrió a un muestreo estadístico para poblaciones finitas, empleando un margen de error del 25%, adecuado para estudios de tipo exploratorio y procesos de validación inicial. Este nivel de error permite obtener una muestra manejable que, aun siendo reducida, resulta suficiente para analizar la pertinencia y viabilidad de la aplicación de la inteligencia artificial en el fortalecimiento de la inclusión comunicativa.
+Para calcular el tamaño de muestra, se aplicó la fórmula de muestreo para poblaciones finitas:
+  
+
+     Fórmula para muestra de población finita (Elaboración propia)
+Donde:
+● n = tamaño de la muestra
+● N = 187 (población total)
+● Z = 1.96 (nivel de confianza del 95 %)
+● p = 0.5 (proporción esperada)
+● q = 1 − p = 0.5
+● e = 0.25 (margen de error del 25 %)
+Aplicación de la fórmula:
+            Procedimiento de muestra de población finita (Elaboración propia)
+El cálculo estadístico realizado determinó que, para una población de 187 personas y bajo un margen de error del 25 %, el tamaño de muestra adecuado es de 15 participantes. Este resultado confirma que, aun tratándose de un estudio exploratorio, es posible obtener información relevante y representativa sin requerir un número elevado de encuestados.
+La muestra calculada permite avanzar en la fase de análisis y validación del proyecto, ofreciendo un equilibrio entre la viabilidad del trabajo de campo y la necesidad de contar con datos suficientes para evaluar el potencial de la inteligencia artificial en la inclusión comunicativa. En este sentido, los 15 participantes seleccionados constituyen una base adecuada para obtener apreciaciones iniciales, identificar patrones y orientar futuras investigaciones o desarrollos más avanzados.
+
+
+
+
+3.5. TECNICAS DE RECOLECCION DE DATOS
+Para dar cumplimiento a los objetivos de la investigación, se emplean técnicas de recolección de datos acordes con un enfoque mixto y con el carácter exploratorio del estudio.
+3.5.1. Observación
+Se realizará observación directa durante las interacciones de las personas con discapacidad auditiva y del habla con prototipos, ejemplos, demostraciones o dinámicas comunicativas mediadas por IA. Esta técnica permitirá identificar:
+                        * Cómo perciben la presencia o intervención de la IA.
+                        * Si comprenden los principios básicos del prototipo o modelo conceptual propuesto.
+                        * Qué barreras emergen en situaciones reales o simuladas de comunicación.
+3.5.2. Entrevista
+Se aplicarán entrevistas semiestructuradas dirigidas a usuarios, familiares, intérpretes y actores sociales involucrados. Esta técnica permitirá profundizar en:
+                        * Experiencias previas de comunicación.
+                        * Barreras sociales y tecnológicas existentes.
+                        * Expectativas, percepciones y temores frente al uso de IA en procesos comunicativos.
+                        * Opiniones sobre la pertinencia del modelo conceptual de IA propuesto.
+3.5.3. Encuesta
+Se aplicarán encuestas estructuradas para obtener datos cuantificables sobre:
+                        * Frecuencia de barreras comunicativas actuales.
+                        * Grado de aceptación de soluciones basadas en IA.
+                        * Percepción de utilidad, viabilidad y facilidad de uso del modelo conceptual planteado.
+Estas encuestas ayudarán a complementar los datos cualitativos obtenidos por entrevistas y observación.
+3.6. INSTRUMENTOS DE RECOLECCIÓN DE DATOS
+Los instrumentos de recolección de datos son herramientas metodológicas diseñadas para captar, registrar y organizar la información relevante que permitirá dar respuesta a los objetivos de una investigación. Según Sampieri, Collado y Lucio (2022), “los instrumentos son medios estructurados que permiten recoger datos válidos y confiables en relación con las variables de estudio, ya sea a través de mediciones directas o de reportes por parte de los participantes” (p. 208). Estos instrumentos deben estar alineados con el tipo de estudio, el enfoque metodológico y las características de la población investigada.
+Los instrumentos seleccionados responden al enfoque mixto de la investigación y permiten analizar tanto dimensiones subjetivas como datos cuantificables relacionados con las barreras comunicativas y la viabilidad de la IA en este contexto.
+3.6.1. Cuestionario estructurado (Escala de Likert)
+Instrumento de naturaleza cuantitativa, diseñado para medir de forma sistemática percepciones, expectativas y niveles de aceptación respecto al uso potencial de la inteligencia artificial como apoyo comunicativo.
+Estructura:
+                        * Consta de 9 ítems afirmativos.
+
+                        * Adaptados con lenguaje claro y accesible para la población objetivo.
+
+                        * Cada ítem se evalúa mediante una escala de Likert de cinco puntos que va desde “Totalmente en desacuerdo” hasta “Totalmente de acuerdo”.
+Variables evaluadas: percepciones de inclusión comunicativa, barreras actuales, utilidad percibida, pertinencia y confianza en la IA como herramienta de apoyo.
+
+
+
+3.6.2. Guía de entrevista semiestructurada
+Instrumento cualitativo orientado a profundizar en las experiencias, vivencias y valoraciones personales de los participantes.
+Estructura:
+                           * Consta de 5 preguntas abiertas.
+
+                           * Aborda temas como: barreras actuales de comunicación, experiencias con tecnologías asistivas, expectativas frente a soluciones basadas en IA, percepción del prototipo conceptual, y posibles mejoras o necesidades no cubiertas.
+Este instrumento permite obtener información detallada para comprender el contexto real de uso y validar la relevancia social y comunicativa del proyecto.
+3.7. PROCEDIMIENTO
+El procedimiento de esta investigación se estructuró en cuatro etapas principales, formuladas en relación directa con los objetivos específicos del estudio. A continuación, se detalla cada una de ellas.
+Identificar las principales barreras comunicativas, sociales y tecnológicas que enfrentan las personas con discapacidad auditiva y del habla en el Distrito de Riohacha.
+Se inició con una revisión documental sobre discapacidad auditiva, accesibilidad comunicativa y tecnologías asistivas basadas en IA. Posteriormente, se aplicó un cuestionario estructurado tipo Likert a personas con discapacidad auditiva y del habla residentes en Riohacha. El instrumento permitió recopilar información sobre:
+                              * Dificultades comunicativas en contextos cotidianos.
+                              * Barreras en el acceso a servicios e información.
+                              * Uso actual de tecnologías para comunicarse.
+                              * Actitudes frente a herramientas basadas en inteligencia artificial.
+De forma complementaria, se realizaron entrevistas semiestructuradas con apoyo de intérpretes, con el fin de profundizar en experiencias personales, percepciones de exclusión, necesidades tecnológicas y expectativas frente a soluciones inclusivas. Esta combinación de técnicas permitió obtener una visión plural y cercana de la problemática.
+Revisar y evaluar enfoques de inteligencia artificial aplicados al reconocimiento de señas y a la accesibilidad comunicativa en contextos similares.
+Con base en los datos obtenidos en la primera etapa, se procedió a analizar estudios, modelos y tecnologías que integran inteligencia artificial para el reconocimiento de señas, interpretación de gestos y accesibilidad comunicativa en distintos contextos. Este análisis incluyó:
+                              * Revisión de algoritmos de visión por computador aplicados a lenguaje de señas.
+                              * Estudio de proyectos implementados en otras regiones y países.
+                              * Evaluación de la viabilidad técnica para el contexto local de Riohacha.
+Esta etapa permitió identificar enfoques relevantes y delimitar los componentes posibles de integrar en una solución conceptual adaptada al entorno regional.
+
+
+Proponer un modelo conceptual o prototipo exploratorio de aplicación de IA que contribuya a mejorar la interacción entre la comunidad sorda y la sociedad oyente.
+Con los insumos anteriores, se diseñó un modelo conceptual exploratorio que describe cómo la inteligencia artificial podría apoyar la inclusión comunicativa. Esta propuesta no constituye un software final, sino un esquema funcional preliminar que integra:
+                              * Entradas (señas, gestos, texto, imágenes).
+                              * Procesos de IA (reconocimiento de patrones, clasificación, traducción básica).
+                              * Salidas (texto o voz sintetizada).
+                              * Consideraciones de accesibilidad digital.
+                              * Requisitos mínimos para un prototipo.
+
+La propuesta fue creada pensando en la realidad tecnológica, social y educativa del Distrito de Riohacha, atendiendo limitaciones como conectividad, disponibilidad de dispositivos y alfabetización digital.
+
+
+
+
+
+
+
+
+Validar la pertinencia y viabilidad de la aplicación de la IA en este contexto mediante entrevistas y pruebas de usabilidad con usuarios y actores sociales involucrados.
+La propuesta conceptual fue presentada a usuarios y familiares, A través de:
+                                 * observación de interacciones con esquemas y simulaciones;
+                                 * entrevistas sobre percepción, aceptabilidad y expectativas;
+                                 * encuestas breves sobre utilidad y viabilidad;
+
+Se evaluó su pertinencia como alternativa para favorecer la inclusión comunicativa local.
+Los participantes manifestaron alta disposición hacia el uso de tecnologías de IA y reconocieron el potencial del modelo conceptual como apoyo en situaciones cotidianas, lo que confirma la relevancia de continuar avanzando hacia la futura construcción de prototipos.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+4. RESULTADOS
+
+
+4.1. Resultados Cuantitativos (Análisis de Encuesta Tipo Likert)
+La siguiente sección presenta los resultados obtenidos del cuestionario aplicado a usuarios con discapacidad auditiva y del habla. Las respuestas fueron evaluadas mediante una escala de Likert de 5 puntos. Se calcularon promedios, valores mínimos y máximos, así como la desviación estándar para cada ítem.
+Enlace al cuestionario: https://forms.gle/QjSm5jCH9kgBaSu96
+4.1.1. Promedio
+Es el valor numérico que representa la tendencia central de las respuestas. Se obtiene sumando todas las puntuaciones dadas a un ítem y dividiéndolas entre el número total de encuestados. Un promedio cercano a 5 indica una alta conformidad con el enunciado del ítem, mientras que un promedio cercano a 1 refleja desacuerdo.
+4.1.2. Rango (Mínimo - Máximo)
+Representa los valores extremos obtenidos en cada ítem, es decir, la puntuación más baja y la más alta dadas por los encuestados. El rango permite observar la dispersión general de las respuestas. Si el rango abarca de 1 a 5, significa que hubo respuestas desde el total desacuerdo hasta el total acuerdo.
+4.1.3. Desviación Estándar
+Mide cuánto varían las respuestas con respecto al promedio. Una desviación estándar baja indica que la mayoría de los participantes respondió de forma similar, mientras que una desviación alta indica mayor diversidad o dispersión en las opiniones.
+
+
+
+
+
+
+4.1.4. Preguntas
+ Gráfico de respuestas de formularios. Título de la pregunta: 1. Me resulta difícil comunicarme con personas que no conocen la lengua de señas.. Número de respuestas: 15 respuestas. 
+
+
+
+Rango: 1 a 5
+Promedio: 3.8
+Desviación estándar: 1.37
+Interpretación: La mayoría de los encuestados reporta dificultades frecuentes para comunicarse fuera de su comunidad lingüística, aunque con variabilidad en las respuestas.
+
+
+
+
+
+
+
+
+ Gráfico de respuestas de formularios. Título de la pregunta: 2.  La falta de intérpretes me impide realizar trámites o acceder a servicios.. Número de respuestas: 15 respuestas. 
+
+Rango: 1 a 5
+Promedio: 4.0
+Desviación estándar: 1.07
+Interpretación: Los resultados reflejan una percepción generalizada de que la falta de intérpretes constituye una barrera significativa en la vida cotidiana.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Gráfico de respuestas de formularios. Título de la pregunta: 3.  Uso con frecuencia un celular, tableta u otro medio para comunicarme con otras personas.. Número de respuestas: 15 respuestas. 
+
+Promedio: 4.13
+Rango: 1 a 5
+Desviación estándar: 1.36
+Interpretación: Los resultados reflejan una fuerte y generalizada aceptación del uso de dispositivos digitales (celular, tableta) como medios frecuentes de comunicación. sugiriendo que la población de estudio ya está familiarizada con herramientas tecnológicas.
+
+
+
+
+
+
+
+
+ Gráfico de respuestas de formularios. Título de la pregunta: 4.  Me gustaría tener una herramienta que me ayude a traducir mis señas en voz o texto.. Número de respuestas: 15 respuestas. 
+
+Rango: 1 a 5
+Promedio: 4.67
+Desviación estándar: 0.49 
+Interpretación: Se evidencia un fuerte interés por herramientas automatizadas que facilitan la comunicación.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Gráfico de respuestas de formularios. Título de la pregunta: 5.  Considero que la tecnología puede facilitar mi vida diaria.. Número de respuestas: 15 respuestas. 
+
+Rango: 1 a 5
+Promedio: 4.33
+Desviación estándar: 1.05
+Interpretación: Los encuestados muestran una alta disposición y receptividad general hacia la incorporación de soluciones tecnológicas.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Gráfico de respuestas de formularios. Título de la pregunta: 6.  Me gustaría participar en el desarrollo o prueba de una solución tecnológica pensada para personas como yo.. Número de respuestas: 15 respuestas. 
+
+Rango: 1 a 5
+Promedio: 4.2
+Desviación estándar: 0.94
+Interpretación: Existe un alto nivel de interés y una marcada disposición de los encuestados a involucrarse activamente en la creación y prueba de nuevas herramientas tecnológicas, como una aplicación de IA.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Gráfico de respuestas de formularios. Título de la pregunta: 7.  Siento que mi comunidad no tiene suficientes recursos tecnológicos adaptados a nuestras necesidades.. Número de respuestas: 15 respuestas. 
+
+Rango: 1 a 5
+Promedio: 4.47
+Desviación estándar: 0.83
+Interpretación: Existe una clara percepción de desatención tecnológica hacia esta comunidad.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Gráfico de respuestas de formularios. Título de la pregunta: 8.  Me es difícil entender a otras personas cuando no hay apoyo visual o textual.. Número de respuestas: 15 respuestas. 
+
+Rango: 1 a 5
+Promedio: 4.2
+Desviación estándar: 1.15
+Interpretación: Hay un fuerte acuerdo por parte de los encuestados en que la ausencia de apoyo visual o textual (como subtítulos, lectura de labios asistida, o un intérprete) es una barrera comunicativa significativa y experimentada con frecuencia.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Gráfico de respuestas de formularios. Título de la pregunta: 9.  Creo que el uso de inteligencia artificial puede contribuir a superar barreras comunicativas entre personas con discapacidad auditiva o del habla y oyentes.. Número de respuestas: 15 respuestas. 
+
+Rango: 1 a 5
+Promedio: 4.4
+Desviación estándar: 1.12
+Interpretación: Se evidencia un entusiasmo excepcional y una convicción muy fuerte por parte de los encuestados sobre el papel de la Inteligencia Artificial como una herramienta efectiva para la inclusión comunicativa.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+4.2. Resultados Cualitativos (Entrevista Semiestructurada)
+Para la obtención de datos cualitativos, se diseñó una entrevista semiestructurada compuesta por cuatro preguntas abiertas, aplicada con apoyo de intérpretes de lengua de señas. Este instrumento permitió explorar las experiencias comunicativas y las expectativas tecnológicas de personas con discapacidad auditiva y del habla. Las preguntas abordaron cómo las barreras afectan su vida diaria, qué tipo de soluciones tecnológicas esperan, qué experiencias positivas o frustrantes han vivido, y cómo se sienten frente al uso de herramientas tecnológicas. Las respuestas fueron registradas manualmente y analizadas mediante codificación temática.
+  
+  
+
+Implementación de entrevistas a personas con discapacidad auditiva y del habla (Elaboración Propia)
+
+
+Las entrevistas confirmaron que las barreras comunicativas impactan de forma negativa la vida de los participantes, y que existe una necesidad latente de soluciones tecnológicas inclusivas. Además, se identificó una actitud positiva hacia la innovación tecnológica y un deseo de participar activamente en su desarrollo y uso. También se les presentó el prototipo de modelo IA para que pudieran experimentar con él.
+4.3. Resultados del Modelo Exploratorio de IA
+Como se planteó dentro del tercer objetivo específico, se elaboró un modelo conceptual o prototipo exploratorio que ilustra cómo la inteligencia artificial podría emplearse para apoyar la inclusión comunicativa de personas con discapacidad auditiva y del habla en el Distrito de Riohacha. Este modelo no constituye un software completamente implementado, sino una representación funcional preliminar que describe los procesos esenciales que intervendrán en un sistema de interpretación asistida por IA.
+Enlace al repositorio del proyecto con el código fuente y documentación extensa:
+https://github.com/Hernan-Mej/sign_language_translator.git
+4.3.1. Funcionamiento Básico
+Para efectos de exploración técnica, el modelo conceptual de inteligencia artificial se estructuró como un prototipo ejecutable en entorno local, desarrollado con herramientas accesibles y ampliamente utilizadas en entornos académicos. Su construcción y ejecución requieren el uso de Visual Studio Code como entorno de desarrollo y Python 3.9 como lenguaje base, ya que esta versión garantiza compatibilidad con bibliotecas especializadas en visión por computador y aprendizaje automático.
+El prototipo se organiza en una estructura modular que permite separar los componentes de entrada, procesamiento y salida, favoreciendo su análisis y futura ampliación. La ejecución del modelo se realiza mediante terminal, utilizando el comando:
+py -m src.main gui
+	Este comando inicia el módulo principal del prototipo, desplegando una interfaz gráfica básica que permite visualizar el flujo de funcionamiento conceptual. La interfaz sirve como punto de interacción experimental donde se ilustran los procesos fundamentales del modelo: captura visual, procesamiento preliminar y generación de una salida comunicativa simulada.
+En términos funcionales, la interfaz no constituye un software final, pero sí un entorno demostrativo que habilita la observación del comportamiento estimado del sistema. Mediante esta estructura, es posible validar nociones clave sobre usabilidad, accesibilidad, comprensión del flujo de trabajo y pertinencia tecnológica para la población objetivo. El modelo, por tanto, cumple una función exploratoria que sitúa las bases para futuras etapas de desarrollo e implementación.  
+En esta interfaz de inicio podremos encontrar un breve resumen de las capacidades del prototipo, como lo serían la detección del lenguaje de señas, el soporte para oraciones complejas o medianamente extensas, texto a voz, traducción de archivos de video e interfaz de entrenamiento para el modelo mismo. también encontraremos un acceso rápido para ejecutar el traductor y la capturacion de datos para entrenar.
+4.3.2. Captura de datos
+  
+
+En este apartado de la interfaz se presentan dos opciones de captura, ambas orientadas a facilitar el proceso de obtención y preparación de datos visuales. Aunque difieren en su forma de interacción —una mediante una interfaz gráfica y otra mediante una línea de comandos (CLI)— ambas cumplen la misma función: simplificar y abstraer el procedimiento técnico de segmentación de imágenes y extracción de fotogramas necesarios para el análisis del modelo.
+Dado que estos procesos suelen resultar complejos, repetitivos y propensos a errores cuando se realizan manualmente, este módulo del prototipo ofrece un entorno más accesible y estructurado para gestionar la captura de datos. De este modo, se optimiza el flujo de trabajo y se habilita al usuario para comprender y manipular las etapas iniciales del reconocimiento visual sin requerir conocimientos avanzados de programación o procesamiento digital de imágenes.
+El proceso de captura de datos incorporado en el prototipo permite gestionar de manera estructurada las muestras necesarias para el análisis visual. Aunque la interfaz presenta un conjunto limitado de opciones, estas abarcan los elementos esenciales para la recolección controlada de señas. El usuario puede especificar la palabra o seña que desea registrar, lo cual permite asociar de forma directa cada captura con su correspondiente categoría lingüística. Asimismo, se define el número de muestras a recolectar, considerando que una mayor cantidad de ejemplos y variación en ángulos contribuye a mejorar la precisión del modelo, aunque incrementa el costo computacional durante el entrenamiento.
+La interfaz también permite ajustar el número de fotogramas (frames) por muestra, así como habilitar una función de captura automática, que inicia y detiene el registro en función de la detección de las manos dentro y fuera del campo visual. Para facilitar el control del proceso, se integran botones destinados a iniciar, pausar y detener la captura, además de un indicador visual que muestra el progreso acumulado de las muestras registradas.
+El mecanismo de captura opera mediante técnicas de visión por computador, específicamente la detección de puntos clave (keypoints) en la estructura de la mano y la configuración espacial de la seña. Estos puntos clave permiten identificar patrones característicos del gesto realizado, los cuales se asocian de manera automática a la palabra definida al inicio del proceso. De esta manera, el prototipo facilita la construcción de conjuntos de datos estructurados que reflejan la variabilidad natural de las señas, constituyendo un insumo fundamental para cualquier etapa posterior de entrenamiento o evaluación de modelos de inteligencia artificial.
+
+
+  
+  
+
+
+
+
+
+
+
+Al concluir la captura de cada muestra, el sistema despliega una ventana emergente (pop-up) que notifica al usuario que el registro ha finalizado correctamente. Esta alerta cumple una doble función: por un lado, confirma que los datos fueron almacenados de manera adecuada; por otro, permite al usuario decidir si desea repetir el proceso de captura para mejorar la calidad de la muestra o continuar con la siguiente. Esta retroalimentación inmediata contribuye a un control más preciso del conjunto de datos generado y facilita la obtención de registros más consistentes y representativos.
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+4.3.3. Entrenamiento
+Aunque el módulo de entrenamiento presenta un conjunto reducido de opciones, constituye una de las partes centrales del prototipo, ya que permite construir el modelo de inteligencia artificial encargado de realizar las futuras interpretaciones o traducciones de señas. Este proceso se basa directamente en todas las muestras previamente recolectadas durante la fase de captura, las cuales son organizadas y procesadas como insumos para el aprendizaje del sistema.
+El módulo posibilita iniciar el entrenamiento utilizando el conjunto de datos almacenado, generando un modelo que identifica patrones en los puntos clave de las señas y los asocia con las etiquetas previamente definidas. Su diseño incorpora la opción de habilitar el uso de GPU (Unidad de Procesamiento Gráfico), lo que permite acelerar el proceso de entrenamiento mediante hardware especializado. Esto resulta particularmente relevante, dado que los modelos de visión por computador y aprendizaje profundo requieren altas capacidades de cómputo, y el uso de una GPU reduce significativamente los tiempos de procesamiento frente a la ejecución exclusiva en CPU.
+De esta manera, el módulo de entrenamiento no solo facilita la construcción del modelo base para futuras pruebas de reconocimiento, sino que también introduce al usuario en la comprensión de las demandas computacionales asociadas al uso de inteligencia artificial. Su integración en el prototipo contribuye a visualizar cómo se estructuran y optimizan los modelos encargados de analizar y traducir señas, consolidándose como un componente esencial dentro de la exploración tecnológica realizada.
+Una vez iniciado el proceso de entrenamiento, el sistema despliega una advertencia informando que la operación puede tomar un tiempo considerable. Esta indicación es necesaria, dado que la duración del entrenamiento depende directamente de la cantidad de muestras recolectadas y del volumen de datos procesados. A mayor número de registros, variabilidad en las señas y cantidad de frames por muestra, mayor será la demanda computacional requerida por el modelo. Esta advertencia contribuye a que el usuario comprenda las implicaciones técnicas del procedimiento y anticipe los tiempos de espera asociados al procesamiento y optimización del modelo.
+
+
+El modelo empleado durante las entrevistas y los acercamientos preliminares con la población fue entrenado tomando como referencia el Diccionario de Lengua de Señas Colombiana (Revolución Educativa – Colombia Aprende, 2022), debido a la limitada disponibilidad de datasets estructurados y estandarizados para la LSC. Esta fuente permite definir un conjunto básico de señas formales y verificadas lingüísticamente, asegurando que el prototipo utilizado en las pruebas iniciales se ajustará, en la medida de lo posible, a los parámetros culturales y lingüísticos propios de la comunidad sorda colombiana.
+    
+
+
+
+
+
+
+
+4.3.4. Traducción
+En el apartado de traducción, la interfaz del prototipo ofrece un módulo dedicado a ejecutar el modelo previamente entrenado. Para ello, el usuario dispone de un selector de modelos, a través del cual puede elegir el archivo correspondiente al modelo generado durante la fase de entrenamiento. Una vez seleccionado, se habilitan dos modalidades de traducción que responden a diferentes escenarios de uso.
+La primera opción es la traducción en tiempo real, que despliega una interfaz similar a la empleada durante la captura de datos, pero adaptada exclusivamente para la interpretación del gesto. En esta modalidad, el sistema procesa continuamente los puntos clave detectados por visión por computadora y produce de inmediato la palabra o seña correspondiente, permitiendo observar el funcionamiento del modelo en ejecución directa.
+La segunda opción corresponde a la traducción de videos, mediante la cual el usuario puede cargar un archivo almacenado en el dispositivo. El sistema analiza el contenido fotograma por fotograma, identifica las señas presentes y genera la interpretación textual asociada. Esta funcionalidad amplía el alcance del prototipo, al permitir la traducción de registros audiovisuales preexistentes sin requerir la participación en vivo del usuario.
+
+
+  
+
+
+
+
+
+
+
+  
+
+  
+
+
+
+
+
+
+
+5. CONCLUSIONES
+La presente investigación permitió analizar el potencial de la inteligencia artificial como alternativa para favorecer la inclusión comunicativa de las personas con discapacidad auditiva y del habla en el Distrito de Riohacha, abordando tanto las barreras actuales como las posibilidades tecnológicas emergentes. Los resultados obtenidos, a partir del enfoque metodológico mixto, evidencian que la IA constituye una herramienta viable y pertinente para fortalecer los procesos de interacción entre la comunidad sorda y la sociedad oyente.
+En primer lugar, se identificó que las personas con discapacidad auditiva enfrentan barreras comunicativas significativas, principalmente relacionadas con la ausencia de intérpretes de LSC, la escasez de recursos tecnológicos accesibles y las dificultades frecuentes para interactuar con personas que no dominan la lengua de señas. Estas barreras no solo limitan la comunicación cotidiana, sino que repercuten en el acceso a servicios, la vida social y la autonomía personal. La evidencia recogida demuestra que la problemática es persistente y afecta múltiples dimensiones de la vida diaria.
+En segundo lugar, el análisis de enfoques y estudios previos permitió confirmar que la inteligencia artificial, especialmente mediante técnicas de visión por computador y aprendizaje automático, ha demostrado eficacia en procesos de reconocimiento de señas y accesibilidad comunicativa en diferentes contextos. Aunque los avances son notables, persiste una brecha significativa en aplicaciones adaptadas al contexto colombiano, donde los recursos y datasets públicos sobre LSC son escasos. De ahí la importancia de explorar modelos ajustados al territorio y a las necesidades reales de la comunidad.
+En tercer lugar, el prototipo conceptual desarrollado durante el estudio demostró la factibilidad de implementar procesos de captura, entrenamiento y traducción de señas en un flujo de trabajo comprensible y replicable. La participación de usuarios y actores sociales confirmó una actitud positiva hacia el uso de tecnologías basadas en IA, así como un interés explícito en formar parte de futuros desarrollos y pruebas. Los resultados cualitativos y cuantitativos muestran que existe una demanda real por herramientas que faciliten la comunicación, y que la comunidad percibe estas soluciones como un apoyo valioso para su inclusión social.
+Asimismo, la evaluación exploratoria del prototipo permitió evidenciar que, aun siendo un modelo inicial, la estructura adoptada ofrece un punto de partida sólido para investigaciones futuras, especialmente en lo relacionado con la integración de datasets locales, la mejora de la precisión del reconocimiento y la ampliación de funcionalidades. La IA aplicada a la LSC no solo es técnicamente posible, sino socialmente necesaria en entornos donde persisten desigualdades en el acceso a intérpretes, recursos educativos y tecnologías inclusivas.
+Finalmente, la investigación confirma que la inteligencia artificial tiene un alto potencial para contribuir a la inclusión comunicativa, siempre que su desarrollo se realice de manera contextualizada, con participación activa de la comunidad sorda y con un enfoque ético y culturalmente pertinente. Este estudio constituye un aporte preliminar, pero significativo, al fortalecimiento de iniciativas tecnológicas inclusivas en Riohacha y abre la puerta a nuevas líneas de trabajo encaminadas a transformar, mediante la tecnología, las condiciones de accesibilidad e interacción de una población históricamente marginada.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+6. RECOMENDACIONES
+El desarrollo del prototipo experimental basado en inteligencia artificial permitió establecer un flujo de trabajo claro para la captura, procesamiento, entrenamiento y traducción de señas. Si bien constituye una prueba de concepto funcional, su estructura técnica y metodológica abre múltiples oportunidades de ampliación, perfeccionamiento y diversificación. A continuación, se presentan recomendaciones orientadas a fortalecer, expandir y proyectar el prototipo hacia futuros desarrollos y aplicaciones.
+6.1. Ampliación del prototipo
+El prototipo desarrollado constituye una base robusta sobre la cual pueden incorporarse nuevos módulos y mejorar las funcionalidades existentes.
+Se recomienda:
+                                    * Incrementar el número y diversidad de muestras, especialmente incorporando variaciones entre usuarios, condiciones de iluminación, ángulos de captura y velocidad de ejecución de las señas.
+
+                                    * Optimizar la interfaz de captura, integrando más opciones de control, retroalimentación visual y guías para el usuario.
+
+                                    * Incorporar técnicas avanzadas de visión por computadora, como modelos de seguimiento esquelético de última generación, que permitan mejorar la precisión en la detección de puntos clave.
+
+                                    * Agregar módulos complementarios, por ejemplo, para corrección automática de errores, análisis del movimiento o validación de la calidad de cada muestra capturada.
+
+Estas ampliaciones contribuirían a robustecer el desempeño del prototipo y facilitar su uso por parte de investigadores, estudiantes y comunidades sordas interesadas en co-crear la herramienta.
+
+
+
+
+
+
+
+
+
+
+6.2. Potencial de uso en otros lenguajes de señas
+Dada la flexibilidad propia de los modelos de aprendizaje automático, el prototipo no está restringido al uso exclusivo de la Lengua de Señas Colombiana (LSC).
+Se recomienda:
+                                       * Explorar procesos de entrenamiento con otras lenguas de señas, adaptando el prototipo a sus particularidades fonológicas, sintácticas y culturales.
+
+                                       * Establecer colaboraciones con comunidades sordas de diferentes regiones, garantizando que las variaciones lingüísticas se integren de manera respetuosa y técnicamente adecuada.
+
+                                       * Construir datasets multilingües, que permitan avanzar hacia un sistema de traducción universal escalable a diversas comunidades.
+
+Esta capacidad de adaptación incrementa significativamente el impacto potencial del prototipo, posicionándolo como una herramienta global para la inclusión comunicativa.
+6.3. Exploración de la traducción inversa (texto/voz → señas)
+El prototipo actual se centra en la traducción unidireccional de señas a texto o voz. Sin embargo, la arquitectura empleada permite proyectar la creación de un canal de comunicación inverso.
+Se recomienda:
+                                          * Desarrollar un módulo capaz de generar lenguaje de señas a partir de texto o voz, mediante modelos generativos, síntesis de movimiento o avatares tridimensionales.
+
+                                          * Explorar tecnologías de animación articulada, que permitan representar de manera natural y comprensible el movimiento de manos, brazos y expresiones faciales.
+
+                                          * Evaluar la aceptabilidad del avatar o representación visual ante comunidades sordas, ya que la naturalidad del movimiento es un factor determinante en su utilidad comunicativa.
+
+Este enfoque complementario permitiría cerrar el ciclo comunicativo, favoreciendo un intercambio bidireccional entre personas oyentes y sordas.
+6.4. Profundización en entrenamiento y datasets locales
+Una de las necesidades identificadas durante el proyecto es la falta de datasets representativos de la comunidad sorda del Distrito de Riohacha y de La Guajira en general. Por ello se recomienda:
+                                             * Construir corpus locales de señas, realizados con la participación activa de personas sordas de la región.
+
+                                             * Ampliar la diversidad demográfica del dataset, incorporando variaciones en edad, género, velocidad de ejecución y estilos personales de señar.
+
+                                             * Implementar prácticas de entrenamiento continuo, permitiendo que el modelo se actualice progresivamente a medida que se incorporan más muestras.
+
+                                             * Documentar exhaustivamente el proceso, garantizando replicabilidad y transparencia para futuros investigadores.
+
+Con ello se fortalecería la pertinencia cultural y lingüística del modelo, así como la precisión de las predicciones.
+6.5. Desarrollo de versiones móviles
+La accesibilidad tecnológica es un factor crítico para la inclusión comunicativa. Por tanto, es recomendable:
+                                                * Desarrollar una versión móvil o híbrida del prototipo, que permita el uso del sistema en teléfonos inteligentes y tabletas.
+
+                                                * Optimizar el consumo de recursos, permitiendo que la aplicación funcione aún en dispositivos de gama media.
+
+                                                * Explorar la integración con cámaras frontales, lo que facilita el uso cotidiano por parte de personas sordas en situaciones reales de comunicación.
+
+                                                * Evaluar la conexión con servicios en la nube, lo cual podría agilizar los procesos de traducción en tiempo real mediante modelos más potentes alojados remotamente.
+
+Estas mejoras incrementarían la utilidad práctica del sistema y permitan una implementación más cercana a la vida diaria de los usuarios.
+7. REFERENCIAS BIBLIOGRÁFICAS
+
+
+
+
+Asuncion, J., Hernández, A., & Paredes, W. (2021). Artificial intelligence as an assistive tool for communication: Inclusive innovation in human-computer interaction. Journal of Accessibility and Design for All, 11(2), 55–72. https://doi.org/10.17411/jacces.v11i2.329 
+
+
+CEPAL. (2022). Inclusión social, económica y política de las personas mayores. Comisión Económica para América Latina y el Caribe. https://www.cepal.org/es/enfoques/inclusion-social-economica-politica-personas-mayores
+
+
+Diario Oriente. (2023). Solo el 5% de los jóvenes sordos en Colombia acceden a educación superior. https://diarioriente.com/altiplano/solo-el-5-d.html
+
+
+El Informador. (2011). Entra en funcionamiento aula para sordociegos en Riohacha. https://www.elinformador.com.co/index.php/region-caribe/77-la-guajira/25236-entra-en-funcionamiento-aula-para-sordociegos-en-riohacha 
+
+
+El País. (2024). Las gafas con IA que ya tienen usos inesperados para invidentes. https://elpais.com/tecnologia/2024-11-03/dime-si-hay-mesas-libres-como-las-nuevas-gafas-con-ia-ya-tienen-usos-inesperados-para-invidentes.html 
+
+
+El País. (2025). Slite: El innovador videojuego para aprender lengua de signos creado por tres universitarios. https://elpais.com/proyecto-tendencias/2025-02-19/slite-el-innovador-videojuego-para-aprender-lengua-de-signos-creado-por-tres-universitarios.html
+
+
+
+
+Hernández, R., Fernández, C., & Baptista, P. (2010). Metodología de la investigación (5.ª ed.). McGraw-Hill.
+Hernández, R., Fernández, C., & Baptista, P. (2014). Metodología de la investigación (6.ª ed.). McGraw-Hill Education.
+
+
+Ladner, R. E. (2015). Design for user empowerment: Accessibility as a human right. Communications of the ACM, 58(7), 32–34. https://doi.org/10.1145/2764468 
+
+
+La Guajira Hoy. (2023). La odisea de las personas en situación de discapacidad en Riohacha. https://laguajirahoy.com/riohacha/la-odisea-de-las-personas-en-situacion-discapacitados-en-riohacha.html
+
+
+Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC). (2023). Comunidad de personas con discapacidad sensorial se beneficiará de la tecnología con nueva aula en Riohacha. https://mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/2315
+
+
+Naciones Unidas. (2023). Día Internacional de las Lenguas de Señas 2023. https://www.un.org/es/observances/sign-languages-day
+
+
+Norman, D. A. (2013). The design of everyday things: Revised and expanded edition. Basic Books.
+Organización Mundial de la Salud (OMS). (2021). World report on hearing. https://www.who.int/publications/i/item/world-report-on-hearing
+
+
+Portafolio. (2024). 500.000 personas en Colombia con discapacidad auditiva. https://www.portafolio.co/mas-contenido/500-000-personas-en-colombia-con-discapacidad-auditiva-545068
+
+
+Sampieri, R. H., Collado, C. F., & Lucio, M. P. B. (2022). Metodología de la investigación: Las rutas cuantitativa, cualitativa y mixta (7.ª ed.). McGraw-Hill Education.
+
+
+UNESCO. (2021). Recomendación sobre la ética de la inteligencia artificial. https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence
+UNESCO. (2022). Acceso a la información y la inclusión digital. https://www.unesco.org/es/access-information-digital-inclusion
+Revolución educativa Colombia Aprende(2022), Diccionario de lenguaje de señas colombiano.
+https://www.colombiaaprende.edu.co/sites/default/files/files_public/2022-04/Diccionario-lengua-de-senas.pdf
